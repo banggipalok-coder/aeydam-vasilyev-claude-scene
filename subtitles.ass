@@ -1,0 +1,185 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Aeydam,Anton,64,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,400,1
+Style: Watermark,Anton,30,&H8CFFFFFF,&H8CFFFFFF,&HC8000000,&HFF000000,0,0,0,0,100,100,1,0,1,2,0,2,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:01:07.40,Watermark,,0,0,0,,{\pos(540,1632)}@aeydmotion
+Dialogue: 0,0:00:00.05,0:00:00.23,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}This{\c&HFFFFFF&} woman
+Dialogue: 0,0:00:00.23,0:00:00.53,Aeydam,,0,0,0,,{\pos(540,1568)}This {\c&H00FFFF&}woman{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.53,0:00:00.80,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}gave{\c&HFFFFFF&} birth
+Dialogue: 0,0:00:00.80,0:00:00.98,Aeydam,,0,0,0,,{\pos(540,1568)}gave {\c&H00FFFF&}birth{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.98,0:00:01.10,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}to{\c&HFFFFFF&} sixty-nine
+Dialogue: 0,0:00:01.10,0:00:02.01,Aeydam,,0,0,0,,{\pos(540,1568)}to {\c&H00FFFF&}sixty-nine{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.01,0:00:02.74,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}children{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.83,0:00:03.11,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} every
+Dialogue: 0,0:00:03.11,0:00:03.49,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}every{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.49,0:00:03.81,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}birth{\c&HFFFFFF&} was
+Dialogue: 0,0:00:03.81,0:00:04.04,Aeydam,,0,0,0,,{\pos(540,1568)}birth {\c&H00FFFF&}was{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.04,0:00:04.63,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}twins{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.63,0:00:05.23,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}triplets{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.23,0:00:05.37,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}or{\c&HFFFFFF&} quadruplets
+Dialogue: 0,0:00:05.37,0:00:06.42,Aeydam,,0,0,0,,{\pos(540,1568)}or {\c&H00FFFF&}quadruplets{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.93,0:00:07.03,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}In{\c&HFFFFFF&} the
+Dialogue: 0,0:00:07.03,0:00:07.08,Aeydam,,0,0,0,,{\pos(540,1568)}In {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.08,0:00:07.54,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}seventeen{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.54,0:00:08.09,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}hundreds{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.09,0:00:08.29,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}in{\c&HFFFFFF&} the
+Dialogue: 0,0:00:08.29,0:00:08.38,Aeydam,,0,0,0,,{\pos(540,1568)}in {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.38,0:00:08.62,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Russian{\c&HFFFFFF&} village
+Dialogue: 0,0:00:08.62,0:00:09.02,Aeydam,,0,0,0,,{\pos(540,1568)}Russian {\c&H00FFFF&}village{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.02,0:00:09.07,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}of{\c&HFFFFFF&} Shuya
+Dialogue: 0,0:00:09.07,0:00:09.73,Aeydam,,0,0,0,,{\pos(540,1568)}of {\c&H00FFFF&}Shuya{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.84,0:00:09.98,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}the{\c&HFFFFFF&} wife
+Dialogue: 0,0:00:09.98,0:00:10.21,Aeydam,,0,0,0,,{\pos(540,1568)}the {\c&H00FFFF&}wife{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.21,0:00:10.33,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}of{\c&HFFFFFF&} a
+Dialogue: 0,0:00:10.33,0:00:10.46,Aeydam,,0,0,0,,{\pos(540,1568)}of {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.46,0:00:10.89,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}peasant{\c&HFFFFFF&} named
+Dialogue: 0,0:00:10.89,0:00:11.25,Aeydam,,0,0,0,,{\pos(540,1568)}peasant {\c&H00FFFF&}named{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.25,0:00:11.68,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Feodor{\c&HFFFFFF&} Vassilyev
+Dialogue: 0,0:00:11.68,0:00:12.51,Aeydam,,0,0,0,,{\pos(540,1568)}Feodor {\c&H00FFFF&}Vassilyev{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.60,0:00:12.83,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}began{\c&HFFFFFF&} having
+Dialogue: 0,0:00:12.83,0:00:13.12,Aeydam,,0,0,0,,{\pos(540,1568)}began {\c&H00FFFF&}having{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.12,0:00:13.57,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}children{\c&HFFFFFF&} in
+Dialogue: 0,0:00:13.57,0:00:13.66,Aeydam,,0,0,0,,{\pos(540,1568)}children {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.66,0:00:14.29,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}seventeen{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.29,0:00:15.09,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}twenty-five{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.34,0:00:15.52,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}She{\c&HFFFFFF&} never
+Dialogue: 0,0:00:15.52,0:00:15.82,Aeydam,,0,0,0,,{\pos(540,1568)}She {\c&H00FFFF&}never{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.82,0:00:15.96,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}had{\c&HFFFFFF&} a
+Dialogue: 0,0:00:15.96,0:00:16.02,Aeydam,,0,0,0,,{\pos(540,1568)}had {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.02,0:00:16.61,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}single{\c&HFFFFFF&} baby
+Dialogue: 0,0:00:16.61,0:00:17.13,Aeydam,,0,0,0,,{\pos(540,1568)}single {\c&H00FFFF&}baby{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.13,0:00:17.51,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Not{\c&HFFFFFF&} once
+Dialogue: 0,0:00:17.51,0:00:18.33,Aeydam,,0,0,0,,{\pos(540,1568)}Not {\c&H00FFFF&}once{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.86,0:00:19.13,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Over{\c&HFFFFFF&} forty
+Dialogue: 0,0:00:19.13,0:00:19.61,Aeydam,,0,0,0,,{\pos(540,1568)}Over {\c&H00FFFF&}forty{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.61,0:00:20.08,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}years{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.08,0:00:20.23,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}she{\c&HFFFFFF&} gave
+Dialogue: 0,0:00:20.23,0:00:20.68,Aeydam,,0,0,0,,{\pos(540,1568)}she {\c&H00FFFF&}gave{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.68,0:00:21.00,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}birth{\c&HFFFFFF&} twenty-seven
+Dialogue: 0,0:00:21.00,0:00:22.02,Aeydam,,0,0,0,,{\pos(540,1568)}birth {\c&H00FFFF&}twenty-seven{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.02,0:00:22.71,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}times:{\c&HFFFFFF&} sixteen
+Dialogue: 0,0:00:22.71,0:00:23.30,Aeydam,,0,0,0,,{\pos(540,1568)}times: {\c&H00FFFF&}sixteen{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.30,0:00:23.54,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}pairs{\c&HFFFFFF&} of
+Dialogue: 0,0:00:23.54,0:00:23.67,Aeydam,,0,0,0,,{\pos(540,1568)}pairs {\c&H00FFFF&}of{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.67,0:00:24.23,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}twins{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.23,0:00:24.67,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}seven{\c&HFFFFFF&} sets
+Dialogue: 0,0:00:24.67,0:00:24.91,Aeydam,,0,0,0,,{\pos(540,1568)}seven {\c&H00FFFF&}sets{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.91,0:00:25.02,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}of{\c&HFFFFFF&} triplets
+Dialogue: 0,0:00:25.02,0:00:25.84,Aeydam,,0,0,0,,{\pos(540,1568)}of {\c&H00FFFF&}triplets{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.84,0:00:25.92,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} four
+Dialogue: 0,0:00:25.92,0:00:26.11,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}four{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.11,0:00:26.37,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}sets{\c&HFFFFFF&} of
+Dialogue: 0,0:00:26.37,0:00:26.46,Aeydam,,0,0,0,,{\pos(540,1568)}sets {\c&H00FFFF&}of{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.46,0:00:27.47,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}quadruplets{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.76,0:00:28.58,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Sixty-nine{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.58,0:00:28.97,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}children{\c&HFFFFFF&} in
+Dialogue: 0,0:00:28.97,0:00:29.06,Aeydam,,0,0,0,,{\pos(540,1568)}children {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.06,0:00:29.69,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}total{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.76,0:00:30.59,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Sixty-seven{\c&HFFFFFF&} of
+Dialogue: 0,0:00:30.59,0:00:30.72,Aeydam,,0,0,0,,{\pos(540,1568)}Sixty-seven {\c&H00FFFF&}of{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.72,0:00:30.84,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}them{\c&HFFFFFF&} reportedly
+Dialogue: 0,0:00:30.84,0:00:31.46,Aeydam,,0,0,0,,{\pos(540,1568)}them {\c&H00FFFF&}reportedly{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.46,0:00:31.94,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}survived{\c&HFFFFFF&} infancy
+Dialogue: 0,0:00:31.94,0:00:32.68,Aeydam,,0,0,0,,{\pos(540,1568)}survived {\c&H00FFFF&}infancy{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.73,0:00:32.83,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}in{\c&HFFFFFF&} an
+Dialogue: 0,0:00:32.83,0:00:32.95,Aeydam,,0,0,0,,{\pos(540,1568)}in {\c&H00FFFF&}an{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.95,0:00:33.26,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}age{\c&HFFFFFF&} when
+Dialogue: 0,0:00:33.26,0:00:33.53,Aeydam,,0,0,0,,{\pos(540,1568)}age {\c&H00FFFF&}when{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.53,0:00:33.81,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}many{\c&HFFFFFF&} children
+Dialogue: 0,0:00:33.81,0:00:34.17,Aeydam,,0,0,0,,{\pos(540,1568)}many {\c&H00FFFF&}children{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.17,0:00:34.28,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}did{\c&HFFFFFF&} not
+Dialogue: 0,0:00:34.28,0:00:34.78,Aeydam,,0,0,0,,{\pos(540,1568)}did {\c&H00FFFF&}not{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.14,0:00:35.32,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}She{\c&HFFFFFF&} spent
+Dialogue: 0,0:00:35.32,0:00:35.90,Aeydam,,0,0,0,,{\pos(540,1568)}She {\c&H00FFFF&}spent{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.90,0:00:36.13,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}about{\c&HFFFFFF&} eighteen
+Dialogue: 0,0:00:36.13,0:00:36.42,Aeydam,,0,0,0,,{\pos(540,1568)}about {\c&H00FFFF&}eighteen{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.42,0:00:36.67,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}years{\c&HFFFFFF&} of
+Dialogue: 0,0:00:36.67,0:00:36.82,Aeydam,,0,0,0,,{\pos(540,1568)}years {\c&H00FFFF&}of{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.82,0:00:36.91,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}her{\c&HFFFFFF&} life
+Dialogue: 0,0:00:36.91,0:00:37.40,Aeydam,,0,0,0,,{\pos(540,1568)}her {\c&H00FFFF&}life{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.40,0:00:38.08,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}pregnant{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.88,0:00:38.92,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}A{\c&HFFFFFF&} monastery
+Dialogue: 0,0:00:38.92,0:00:39.46,Aeydam,,0,0,0,,{\pos(540,1568)}A {\c&H00FFFF&}monastery{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.46,0:00:40.09,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}recorded{\c&HFFFFFF&} every
+Dialogue: 0,0:00:40.09,0:00:40.42,Aeydam,,0,0,0,,{\pos(540,1568)}recorded {\c&H00FFFF&}every{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.42,0:00:40.96,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}birth{\c&HFFFFFF&} and
+Dialogue: 0,0:00:40.96,0:00:41.22,Aeydam,,0,0,0,,{\pos(540,1568)}birth {\c&H00FFFF&}and{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.22,0:00:41.58,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}reported{\c&HFFFFFF&} the
+Dialogue: 0,0:00:41.58,0:00:41.63,Aeydam,,0,0,0,,{\pos(540,1568)}reported {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.63,0:00:41.93,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}family{\c&HFFFFFF&} to
+Dialogue: 0,0:00:41.93,0:00:42.02,Aeydam,,0,0,0,,{\pos(540,1568)}family {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.02,0:00:42.51,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Moscow{\c&HFFFFFF&} in
+Dialogue: 0,0:00:42.51,0:00:42.59,Aeydam,,0,0,0,,{\pos(540,1568)}Moscow {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.59,0:00:43.09,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}seventeen{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.09,0:00:43.87,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}eighty-two{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.25,0:00:44.53,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Guinness{\c&HFFFFFF&} World
+Dialogue: 0,0:00:44.53,0:00:44.68,Aeydam,,0,0,0,,{\pos(540,1568)}Guinness {\c&H00FFFF&}World{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.68,0:00:45.05,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Records{\c&HFFFFFF&} still
+Dialogue: 0,0:00:45.05,0:00:45.44,Aeydam,,0,0,0,,{\pos(540,1568)}Records {\c&H00FFFF&}still{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.44,0:00:45.76,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}lists{\c&HFFFFFF&} her
+Dialogue: 0,0:00:45.76,0:00:45.93,Aeydam,,0,0,0,,{\pos(540,1568)}lists {\c&H00FFFF&}her{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.93,0:00:46.06,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}as{\c&HFFFFFF&} the
+Dialogue: 0,0:00:46.06,0:00:46.13,Aeydam,,0,0,0,,{\pos(540,1568)}as {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.13,0:00:46.55,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}most{\c&HFFFFFF&} prolific
+Dialogue: 0,0:00:46.55,0:00:47.06,Aeydam,,0,0,0,,{\pos(540,1568)}most {\c&H00FFFF&}prolific{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.06,0:00:47.45,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}mother{\c&HFFFFFF&} ever
+Dialogue: 0,0:00:47.45,0:00:47.91,Aeydam,,0,0,0,,{\pos(540,1568)}mother {\c&H00FFFF&}ever{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.35,0:00:48.61,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}But{\c&HFFFFFF&} here
+Dialogue: 0,0:00:48.61,0:00:48.89,Aeydam,,0,0,0,,{\pos(540,1568)}But {\c&H00FFFF&}here{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.89,0:00:49.01,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}is{\c&HFFFFFF&} the
+Dialogue: 0,0:00:49.01,0:00:49.08,Aeydam,,0,0,0,,{\pos(540,1568)}is {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.08,0:00:49.77,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}mystery:{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.97,0:00:50.37,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}doctors{\c&HFFFFFF&} today
+Dialogue: 0,0:00:50.37,0:00:50.80,Aeydam,,0,0,0,,{\pos(540,1568)}doctors {\c&H00FFFF&}today{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.80,0:00:51.05,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}doubt{\c&HFFFFFF&} the
+Dialogue: 0,0:00:51.05,0:00:51.11,Aeydam,,0,0,0,,{\pos(540,1568)}doubt {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.11,0:00:51.78,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}story{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.98,0:00:52.21,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}No{\c&HFFFFFF&} birth
+Dialogue: 0,0:00:52.21,0:00:52.38,Aeydam,,0,0,0,,{\pos(540,1568)}No {\c&H00FFFF&}birth{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.38,0:00:52.75,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}records{\c&HFFFFFF&} survive
+Dialogue: 0,0:00:52.75,0:00:53.45,Aeydam,,0,0,0,,{\pos(540,1568)}records {\c&H00FFFF&}survive{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.46,0:00:53.65,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} even
+Dialogue: 0,0:00:53.65,0:00:53.86,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}even{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.86,0:00:54.04,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}her{\c&HFFFFFF&} first
+Dialogue: 0,0:00:54.04,0:00:54.46,Aeydam,,0,0,0,,{\pos(540,1568)}her {\c&H00FFFF&}first{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.46,0:00:54.79,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}name{\c&HFFFFFF&} is
+Dialogue: 0,0:00:54.79,0:00:54.85,Aeydam,,0,0,0,,{\pos(540,1568)}name {\c&H00FFFF&}is{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.85,0:00:55.61,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}uncertain{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.88,0:00:56.10,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Some{\c&HFFFFFF&} believe
+Dialogue: 0,0:00:56.10,0:00:56.35,Aeydam,,0,0,0,,{\pos(540,1568)}Some {\c&H00FFFF&}believe{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.35,0:00:56.45,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}the{\c&HFFFFFF&} record
+Dialogue: 0,0:00:56.45,0:00:56.80,Aeydam,,0,0,0,,{\pos(540,1568)}the {\c&H00FFFF&}record{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.80,0:00:57.22,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}mixed{\c&HFFFFFF&} up
+Dialogue: 0,0:00:57.22,0:00:57.28,Aeydam,,0,0,0,,{\pos(540,1568)}mixed {\c&H00FFFF&}up{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.28,0:00:57.69,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}several{\c&HFFFFFF&} wives
+Dialogue: 0,0:00:57.69,0:00:58.03,Aeydam,,0,0,0,,{\pos(540,1568)}several {\c&H00FFFF&}wives{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.03,0:00:58.33,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}into{\c&HFFFFFF&} one
+Dialogue: 0,0:00:58.33,0:00:58.74,Aeydam,,0,0,0,,{\pos(540,1568)}into {\c&H00FFFF&}one{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.20,0:00:59.33,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Was{\c&HFFFFFF&} she
+Dialogue: 0,0:00:59.33,0:00:59.64,Aeydam,,0,0,0,,{\pos(540,1568)}Was {\c&H00FFFF&}she{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.64,0:00:59.66,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}a{\c&HFFFFFF&} medical
+Dialogue: 0,0:00:59.66,0:01:00.02,Aeydam,,0,0,0,,{\pos(540,1568)}a {\c&H00FFFF&}medical{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.02,0:01:00.77,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}miracle{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.80,0:01:00.91,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}or{\c&HFFFFFF&} history's
+Dialogue: 0,0:01:00.91,0:01:01.61,Aeydam,,0,0,0,,{\pos(540,1568)}or {\c&H00FFFF&}history's{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.61,0:01:02.20,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}greatest{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.20,0:01:03.07,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}exaggeration{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.56,0:01:03.95,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Nobody{\c&HFFFFFF&} knows
+Dialogue: 0,0:01:03.95,0:01:04.18,Aeydam,,0,0,0,,{\pos(540,1568)}Nobody {\c&H00FFFF&}knows{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.18,0:01:04.30,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}for{\c&HFFFFFF&} sure
+Dialogue: 0,0:01:04.30,0:01:04.85,Aeydam,,0,0,0,,{\pos(540,1568)}for {\c&H00FFFF&}sure{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.33,0:01:05.72,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Don't{\c&HFFFFFF&} forget
+Dialogue: 0,0:01:05.72,0:01:05.89,Aeydam,,0,0,0,,{\pos(540,1568)}Don't {\c&H00FFFF&}forget{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.89,0:01:06.04,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}to{\c&HFFFFFF&} follow
+Dialogue: 0,0:01:06.04,0:01:06.32,Aeydam,,0,0,0,,{\pos(540,1568)}to {\c&H00FFFF&}follow{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.32,0:01:07.06,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}@aeydmotion{\c&HFFFFFF&}
